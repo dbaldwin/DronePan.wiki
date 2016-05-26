@@ -1,0 +1,11 @@
+# DronePan
+
+Welcome to DronePan - the free and opensource panorama application for DJI drones and the Osmo handheld gimbal.
+
+## User information
+
+* [[Some tips on getting good Osmo panoramas|Osmo panoramas]]
+
+## Technical/developer information
+
+* [[How yaw angles are reported differently by the different units|Yaw values]]
