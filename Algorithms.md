@@ -10,6 +10,8 @@ Once that's done - you wait for it to send gimbal state updates - and look at th
 
 We will wait 5 times "the time the gimbal has been told to use + 0.5s" (currently a total of about 5s) for the reported values to get close enough to the requested values before giving up with an "Unable to set gimbal attitude" error.
 
+![Gimbal flowchart](img/gimbal-flowchart.png)
+
 ## Camera photograph
 
 This is a little more complex - since the camera can be shooting or storing.
