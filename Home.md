@@ -9,3 +9,4 @@ Welcome to DronePan - the free and opensource panorama application for DJI drone
 ## Technical/developer information
 
 * [[How yaw angles are reported differently by the different units|Yaw values]]
+* [[Short notes on the command algorithms in use|Algorithms]]
