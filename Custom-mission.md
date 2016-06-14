@@ -5,7 +5,9 @@ Things to follow up on.
 Testing gimbal yaw i1 mission gave a timeout after about 24 steps.
 
 ```
-Error Domain=DJISDKErrorDomain Code=-1003 "Execution of this process has timed out(code:-1003)" UserInfo={NSLocalizedDescription=Execution of this process has timed out(code:-1003)}
+Error Domain=DJISDKErrorDomain Code=-1003
+"Execution of this process has timed out(code:-1003)"
+UserInfo={NSLocalizedDescription=Execution of this process has timed out(code:-1003)}
 ```
 
 * How to handle?
@@ -18,7 +20,9 @@ Error Domain=DJISDKErrorDomain Code=-1003 "Execution of this process has timed o
 Stopping mission often fails - with an error about being busy or in a non-stopping state.
 
 ```
-Error Domain=DJISDKCameraErrorDomain Code=-3002 "Camera is busy or the command is not supported in the camera's current state(code:-3002)" UserInfo={NSLocalizedDescription=Camera is busy or the command is not supported in the camera's current state(code:-3002)}
+Error Domain=DJISDKCameraErrorDomain Code=-3002
+"Camera is busy or the command is not supported in the camera's current state(code:-3002)"
+UserInfo={NSLocalizedDescription=Camera is busy or the command is not supported in the camera's current state(code:-3002)}
 ```
 
 How best to handle?
