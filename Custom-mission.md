@@ -34,6 +34,6 @@ What do DJI recommend?
 
 ## Telemetry
 
-The I1 and P4 needed gimbal yaw adjusted to match AC yaw. This is already shown not to be needed in a custom mission.
+The I1 and P4 needed gimbal yaw adjusted to match aircraft yaw. This is already shown not to be needed in a custom mission.
 
 The gimbal yaw angle telemetry was off during testing - perhaps it's not needed there either. Needs testing

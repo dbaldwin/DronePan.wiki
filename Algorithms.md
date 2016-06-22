@@ -18,7 +18,7 @@ We will wait 5 times "the time the gimbal has been told to use + 0.5s" (currentl
 
 This is a little more complex - since the camera can be shooting or storing.
 
-We ask it to take a shot - and then wait for updates. When checking - if the camera hasn't even started shooting - we send the take a photo command again. If it's started shooting or is storing - we'll just wait for another loop. So - it gets 5 attempts to actually start taking a photo - and once a photo is started it gets 5 attempts (currently 10 sec total) to actually save it.
+We ask it to take a shot - and then wait for updates. When checking - if the camera hasn't even started shooting - we send the take a photo command again. If it's started shooting or is storing - we'll just wait for another loop. So - it gets 5 attempts to actually start taking a photo - and once a photo is started it gets 5 attempts (currently 10 seconds total) to actually save it.
 
 [![Camera flowchart](img/camera-flowchart.png)](img/camera-flowchart.png)
 

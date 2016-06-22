@@ -8,12 +8,12 @@ The Osmo is simple - yaw 0 is forwards.
 
 #### Simulator
 
-* Gimbal yaw will report the current physical AC yaw of the aircraft as it sits on the bench
-* AC yaw will be simulated and therefore not match
+* Gimbal yaw will report the current physical aircraft yaw of the aircraft as it sits on the bench
+* Aircraft yaw will be simulated and therefore not match
 
 #### Flying
 
-* Gimbal yaw will report the current AC yaw of the aircraft
+* Gimbal yaw will report the current aircraft yaw of the aircraft
 
 ***
 
@@ -21,12 +21,12 @@ The Osmo is simple - yaw 0 is forwards.
 
 #### Simulator
 
-* Gimbal yaw will report the current AC yaw of the aircraft
-* AC yaw will be simulated and therefore not match
+* Gimbal yaw will report the current aircraft yaw of the aircraft
+* Aircraft yaw will be simulated and therefore not match
 
 #### Flying
 
-* Gimbal yaw will report the current AC yaw of the aircraft
+* Gimbal yaw will report the current aircraft yaw of the aircraft
 
 ***
 

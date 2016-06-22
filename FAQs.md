@@ -7,32 +7,34 @@ Microsoft ICE
 #### Why does video feed disconnect in the GO app after I open DronePan?
 
 There is a known issue wherein users occasionally experience a video feed disconnection in DJI GO app when switching between third party apps and DJI GO. We are working with DJI to address the issue. Until we figure out a permanent solution, we recommend following these steps to avoid video feed disconnection:
-1. Fly to the Pano Point
+
+1. Fly to the Panorama Point
 2. Close DJI Go App with normal Home button
 3. Open DronePan
-4. Shoot your Pano
+4. Shoot your Panorama
 5. Double Tap Home Button
 6. Close DronePan Completely
 7. Switch to DJI Go
 
-#### What firmware should I install on Inspire / P3 to use DronePan?
+#### What firmware should I install to use DronePan?
 
-For DronePan to function properly your drone needs to be on the latest firmware
+For DronePan to function properly your drone and/or handheld gimbal needs to be on the latest firmware.
 
 #### DronePan will not connect to my device?
 
-Before using DronePan for the first time, you need to connect your device to wifi so that your device can register with DJI’s servers.
+Before using DronePan for the first time, you need to connect your device to wifi so that your device can register with DJI's servers.
 
-#### How can I share my DronePan to the web?
+#### How can I share my DronePan panorama to the web?
 
 You have a few options:
-add it to your site by uploading the sitched .jpg .swf .js and .htm output files
-send us a DropBox folder containing files mentioned in above, and we’ll reply with a link
-create an account at one of the following: 360cities.net, round.me, Holobuilder.com
 
-#### Can I shoot HDR / bracketing with DronePan?
+* add it to your site by uploading the stitched .jpg .swf .js and .htm output files
+* send us a DropBox folder containing files mentioned in above, and we'll reply with a link
+* create an account at one of the following: 360cities.net, round.me, Holobuilder.com
 
-DronePan does not yet support HDR / bracketing. We’ve had a lot of requests for this and we’re investigating how to incorporate it in a future release.
+#### Can I shoot HDR / AEB bracketing with DronePan?
+
+DronePan does not yet support HDR or AEB bracketing. We've had a lot of requests for this and we're investigating how to add it in a future release.
 
 #### Is DronePan the most amazing app ever built for drones?
 
@@ -40,38 +42,61 @@ We like it :)
 
 #### Is DronePan available on android?
 
-Not currently, but we’re working on it.
+Not currently, but we're working on it.
 
 #### Which products are compatible with DronePan?
 
-Phantom 3, Phantom 4, Inspire 1, Inspire X5, Osmo
+Phantom 3, Phantom 4, Inspire 1 with X3, Inspire 1 with X5(R), Osmo with X3, Osmo with X5(R)
 
-#### What are the best camera settings while taking a DronePan?
+#### What are the best camera settings while taking a panorama with DronePan?
 
 Although ideal settings will vary based on conditions, manual exposure is a MUST, and we also recommend locking the white balance.
 
 #### What is error code 209 when DronePan tells me to move my switch to F position?
 
-DronePan relies on the flight mode switch to operate. When in Yaw mode the switch must be in the F position to let DronePan control your aircraft. If you see error code 209 there’s a good chance you’ll need to enable multiple flight modes in the DJI GO app. Just toggle into GO and flip your switch a few times. You will be prompted to enable multiple flight modes. Click OK and then switch back to DronePan. You should now be able to capture your panorama. NOTE: this should be done while on the ground.
+DronePan relies on the flight mode switch to operate. To be able to yaw the aircraft the switch must be in the F position to let DronePan control your aircraft. If you see error code 209 there's a good chance you'll need to enable multiple flight modes in the DJI GO app. Just toggle into GO and flip your switch a few times. You will be prompted to enable multiple flight modes. Click OK and then switch back to DronePan. You should now be able to capture your panorama. NOTE: this should be done while on the ground.
 
-#### I shot multiple DronePans during the same flight, and I’m having trouble delineating between the panos?
+#### I shot multiple panoramas during the same flight, and I'm having trouble delineating between the sets of photos?
 
-We've run into this issue ourselves in testing, and it is exacerbated by the vertical columns as it isn't quite as easy to quickly identify the variance from one pano to the next. Unfortunately, at the moment the DJI SDK does not allow us to access the memory card so haven't found a way to folder or rename from one pano to the next. 
+We've run into this issue ourselves in testing, and it is exacerbated by the vertical columns as it isn't quite as easy to quickly identify the variance from one pano to the next. Unfortunately, at the moment the DJI SDK does not allow us to access the memory card so haven't found a way to group by folder or rename from one pano to the next. 
+
 Our personal tricks include: 
-1) looking at the GPS data in the EXIF data, so if you shoot from slightly different locations GPS can be used to delineate. 
-2) glance at the time stamps in hopes of identifying any sizable window between panos.
+
+* looking at the GPS data in the EXIF data, so if you shoot from slightly different locations GPS can be used to delineate
+* glance at the time stamps in hopes of identifying any sizable window between panos
+* point at something (e.g. yourself) and take a single shot.
 
 Of course these are not reliable long term solutions and we will continue investigating a pano ID method.
 
-#### I’m testing DronePan on the bench and it is only moving the gimbal up and down? 
+#### I'm testing DronePan on the bench and it is only moving the gimbal up and down? 
 
-DronePan currently only supports aircraft yaw method. Due to a newly discovered bug in the SDK we were required to temporarily remove gimbal method until we can sort through the SDK bug.
+DronePan currently only supports aircraft yaw method. Due to a newly discovered bug in the SDK we were required to temporarily remove gimbal yaw support for the Inspire. Work is in progress on bringing this back.
 
 #### DronePan did something weird - how do I report / diagnose the issue?
 
-Please click setting button in the top right > copy log in the bottom left > paste log in pastebin > share log in the FB group.
+Let is know :) The easiest way is via our Facebook group.
+
+We don't want it doing weird things either but we do need some help:
+
+* What actually happened? "It didn't work" doesn't give us a lot to go on
+* What version of DronePan are you running - see Settings (button top right) and note the version (lower right corner)
+* What DJI device are you running and which firmware version is it on
+* What does the DronePan log say - see Settings (button top right) > Copy log to clipboard (lower left corner) and then share the log via some online paste service (pastebin, github gist, anything that allows you to paste in text content and send us a link).
 
 #### There are holes or gaps in my final stitch - what is causing this?
 
-Beware that stitching software often has issues establishing control points if you shoot over smooth water or clear blue skies. 
-In the first 10 months of DronePan we had a missed shot bug where aircraft would occasionally ignore the commands for gimbal movement or yaw given by the app, but that bug is mostly dead now due to extensive retry logic. However it is definitely possible the missed shot SDK bug will still occur occasionally. We are constantly optimizing the app to prevent this.
+Beware that stitching software often has issues establishing control points if you shoot over smooth water or clear blue skies. You can check this by looking to see if there are any images left out of the stitch or left in odd positions.
+
+In the first 10 months of DronePan we had a missed shot bug where aircraft would occasionally ignore the commands for gimbal movement or yaw given by the app, but that bug is mostly dead now due to extensive retry logic.
+
+In most cases now - a missed shot is either ignored (the stitcher couldn't see that it was linked so didn't include it) or badly positioned (the stitcher has placed it wildly incorrectly but behind other shots). In this case you'll need to work with the stitching software controls to include it and place it correctly.
+
+However it is definitely possible the missed shot SDK bug will still occur occasionally. We are constantly optimizing the app to prevent this.
+
+#### There's a funny blue haze/patch in my stitch?
+
+If you've got a sky photo that is pretty clear - then the stitcher has difficulty. It seems that quite often the stitcher just leaves it in the middle of the shot not linked to anything else - but it still does a merge of the colour leaving a nice blue smear. Check to see if you have a non-linked sky shot and move it to where it should be.
+
+#### My Osmo keeps telling me it can't set gimbal attitude?
+
+The angles that the unit tells us about are relative to the angle of the handle of the Osmo itself. But - the SDK does not allow us to find out what that angle is. Make sure that you've got the Osmo handle as near vertical as you can and this should stop happening. [[Some more tips on getting good Osmo panoramas|Osmo panoramas]]

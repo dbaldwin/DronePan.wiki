@@ -1,4 +1,4 @@
-Dronepan from 1.4.2 supports the DJI Osmo - but there are a couple of things to be aware of.
+DronePan from 1.4.2 supports the DJI Osmo - but there are a couple of things to be aware of.
 
 ## Setup
 

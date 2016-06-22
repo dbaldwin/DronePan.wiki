@@ -1,6 +1,6 @@
 # Welcome to DronePan
 
-Welcome to DronePan - the free and opensource panorama application for DJI drones and the Osmo handheld gimbal.
+Welcome to DronePan - the free and open source panorama application for DJI drones and the Osmo handheld gimbal.
 
 ## User information
 
