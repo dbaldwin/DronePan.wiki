@@ -100,3 +100,20 @@ If you've got a sky photo that is pretty clear - then the stitcher has difficult
 #### My Osmo keeps telling me it can't set gimbal attitude?
 
 The angles that the unit tells us about are relative to the angle of the handle of the Osmo itself. But - the SDK does not allow us to find out what that angle is. Make sure that you've got the Osmo handle as near vertical as you can and this should stop happening. [[Some more tips on getting good Osmo panoramas|Osmo panoramas]]
+
+#### My Drone tells me it can't set gimbal attitude?
+
+This means that we've told the drone 5 times to change the angle the gimbal is pointing (its attitude) and it hasn't done so.
+
+In a little more detail - the process starts with us saying
+
+* move to this angle and do it in this length of time
+
+The drone also sends us constantly a stream of what the current angle is (as well as lots of other information) - so we watch the incoming data and check to see if it has moved. We'll wait as long as the time specified for the move plus half a second.
+
+If it hasn't moved to the right place - we'll ask again. Up to 5 times. If it simply refuses to move the gimbal within 5 times then we assume that it's not going to listen and stop the run.
+
+Why doesn't the drone do as it's told sometimes? We don't know. We know only two things - one is that it took the command without returning an error the other is that it hasn't moved the gimbal. It has given us no other error or warning either :(
+
+Best suggestion for now is simply to try again.
+
