@@ -74,7 +74,7 @@ DronePan currently only supports aircraft yaw method. Due to a newly discovered 
 
 #### DronePan did something weird - how do I report / diagnose the issue?
 
-Let is know :) The easiest way is via our Facebook group.
+Let us know :) The easiest way is via our Facebook group.
 
 We don't want it doing weird things either but we do need some help:
 
