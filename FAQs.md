@@ -1,3 +1,9 @@
+#### Getting the logs
+
+Start the app and head to the settings page. Bottom left corner there's a copy log to clipboard button
+
+Logs are only kept for a few days - so don't delay too long :)
+
 #### What programs do you recommend for stitching? 
 
 AutoPano
