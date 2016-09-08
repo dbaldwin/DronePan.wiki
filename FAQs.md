@@ -40,7 +40,7 @@ You have a few options:
 
 #### Can I shoot HDR / AEB bracketing with DronePan?
 
-DronePan does not yet support HDR or AEB bracketing. We've had a lot of requests for this and we're investigating how to add it in a future release.
+DronePan currently supports AEB. In order to use AEB you need to enable 3 shot AEB in GO.
 
 #### Is DronePan the most amazing app ever built for drones?
 
@@ -109,6 +109,10 @@ The angles that the unit tells us about are relative to the angle of the handle 
 
 #### My Drone tells me it can't set gimbal attitude?
 
+WORKAROUND
+Click on the settings cog in the top right. If it's showing sky row then switch to horizon. Alternatively you can enable +30 gimbal tilt inside DJI go to get this to work with the sky row enabled.
+
+EXPLANATION
 This means that we've told the drone 5 times to change the angle the gimbal is pointing (its attitude) and it hasn't done so.
 
 In a little more detail - the process starts with us saying
@@ -121,5 +125,5 @@ If it hasn't moved to the right place - we'll ask again. Up to 5 times. If it si
 
 Why doesn't the drone do as it's told sometimes? We don't know. We know only two things - one is that it took the command without returning an error the other is that it hasn't moved the gimbal. It has given us no other error or warning either :(
 
-Best suggestion for now is simply to try again.
-
+Soft landings,
+DP Team
