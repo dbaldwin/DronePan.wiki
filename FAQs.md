@@ -109,11 +109,27 @@ The angles that the unit tells us about are relative to the angle of the handle 
 
 #### My Drone tells me it can't set gimbal attitude?
 
-WORKAROUND
-Click on the settings cog in the top right. If it's showing sky row then switch to horizon. Alternatively you can enable +30 gimbal tilt inside DJI go to get this to work with the sky row enabled.
+##### Phantom Users
 
-EXPLANATION
-This means that we've told the drone 5 times to change the angle the gimbal is pointing (its attitude) and it hasn't done so.
+This can be caused by DronePan trying to photograph above the horizon when this hasn't been enabled in DJI Go.
+
+You can fix this by telling DronePan not to go to a higher angle than the horizon or you can enable the setting in DJI Go.
+
+To set the horizon limit in DronePan:
+
+> With your drone connected and DronePan running - click on the settings cog in the top right. If it's showing sky row then switch to horizon.
+
+To enable the setting in DJI Go:
+
+> Enable +30 gimbal tilt
+
+This does **not** apply to the Inspire models.
+
+##### Other causes/explanation of the message
+
+DronePan has not managed to get your drone to change the gimbal attitude - the angle setting for all three axes (note that it's attitude - not altitude).
+
+So - this means that we've told the drone 5 times to change the angle the gimbal is pointing (its attitude) and it hasn't done so.
 
 In a little more detail - the process starts with us saying
 
@@ -124,6 +140,8 @@ The drone also sends us constantly a stream of what the current angle is (as wel
 If it hasn't moved to the right place - we'll ask again. Up to 5 times. If it simply refuses to move the gimbal within 5 times then we assume that it's not going to listen and stop the run.
 
 Why doesn't the drone do as it's told sometimes? We don't know. We know only two things - one is that it took the command without returning an error the other is that it hasn't moved the gimbal. It has given us no other error or warning either :(
+
+-- 
 
 Soft landings,
 DP Team
