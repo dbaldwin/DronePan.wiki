@@ -1,5 +1,7 @@
 = DronePan FAQs
-:toc: preamble
+:toc: macro
+
+toc::[]
 
 == Getting the logs
 
