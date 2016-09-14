@@ -11,7 +11,9 @@ TIP: Logs are only kept for a few days - so don't delay too long :)
 
 == What programs do you recommend for stitching?
 
-AutoPano PTGui Microsoft ICE
+* AutoPano
+* PTGui
+* Microsoft ICE
 
 == Why does video feed disconnect in the GO app after I open DronePan?
 
@@ -27,13 +29,11 @@ There is a known issue wherein users occasionally experience a video feed discon
 
 == What firmware should I install to use DronePan?
 
-For DronePan to function properly your drone and/or handheld gimbal
-needs to be on the latest firmware.
+For DronePan to function properly your drone and/or handheld gimbal needs to be on the latest firmware.
 
 == DronePan will not connect to my device?
 
-Before using DronePan for the first time, you need to connect your
-device to wifi so that your device can register with DJI's servers.
+When running DronePan for the first time, you need to connect your device to wifi/mobile network so that your device can register with DJI's servers. This should only be needed the very first time.
 
 == How can I share my DronePan panorama to the web?
 
@@ -57,13 +57,11 @@ Not currently, but we're working on it.
 
 == Which products are compatible with DronePan?
 
-Phantom 3, Phantom 4, Inspire 1 with X3, Inspire 1 with X5(R), Osmo with
-X3, Osmo with X5(R)
+Phantom 3, Phantom 4, Inspire 1 with X3, Inspire 1 with X5(R), Osmo with X3, Osmo with X5(R)
 
 == What are the best camera settings while taking a panorama with DronePan?
 
-Although ideal settings will vary based on conditions, manual exposure
-is a MUST, and we also recommend locking the white balance.
+Although ideal settings will vary based on conditions, manual exposure is a MUST, and we also recommend locking the white balance.
 
 == What is error code 209 when DronePan tells me to move my switch to F position?
 
@@ -87,7 +85,7 @@ DronePan currently only supports aircraft yaw method. Due to a newly discovered 
 
 == DronePan did something weird - how do I report / diagnose the issue?
 
-Let us know :) The easiest way is via our Facebook group.
+Let us know :) The easiest way is via our Facebook group. You can also submit an issue via our https://github.com/dbaldwin/DronePan/issues[issues list].
 
 We don't want it doing weird things either but we do need some help:
 
@@ -112,7 +110,7 @@ If you've got a sky photo that is pretty clear - then the stitcher has difficult
 
 == My Osmo keeps telling me it can't set gimbal attitude?
 
-The angles that the unit tells us about are relative to the angle of the handle of the Osmo itself. But - the SDK does not allow us to find out what that angle is. Make sure that you've got the Osmo handle as near vertical as you can and this should stop happening. [[Some more tips on getting good Osmo panoramas|Osmo panoramas]]
+The angles that the unit tells us about are relative to the angle of the handle of the Osmo itself. But - the SDK does not allow us to find out what that angle is. Make sure that you've got the Osmo handle as near vertical as you can and this should stop happening. https://github.com/dbaldwin/DronePan/wiki/Osmo-panoramas[Some more tips on getting good Osmo panoramas]
 
 == My Drone tells me it can't set gimbal attitude?
 
