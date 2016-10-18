@@ -57,11 +57,17 @@ Not currently, but we're working on it.
 
 == Which products are compatible with DronePan?
 
-Phantom 3, Phantom 4, Inspire 1 with X3, Inspire 1 with X5(R), Osmo with X3, Osmo with X5(R)
+Phantom 3, Phantom 4, Inspire 1 with X3, Inspire 1 with X5(R), Osmo with X3, Osmo with X5(R).
+
+We will try to add all new devices but we often need to wait for DJI to release an upgraded SDK first.
 
 == What are the best camera settings while taking a panorama with DronePan?
 
 Although ideal settings will vary based on conditions, manual exposure is a MUST, and we also recommend locking the white balance.
+
+== Why do I need to have my drone connected to change settings?
+
+DronePan has various settings (number of rows, shots per row etc) and it depends on which type of device you have as to which settings are relevant. To do this - it saves your settings per device type - so if you have both an Inspire and a Phantom they have separate settings. So - it needs to know what device is connected to know what settings to show and where to save them.
 
 == What is error code 209 when DronePan tells me to move my switch to F position?
 
